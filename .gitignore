@@ -13,4 +13,4 @@ coverage/
 .idea/
 EOF
 
-.env*
+config.bat
